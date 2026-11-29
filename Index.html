@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ValuNorm — Normalisation du BAIIA pour CPA & CBV | Québec</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,sans-serif}
+body{background:#f8fafc;color:#0f172a;line-height:1.6}
+header{position:fixed;top:0;left:0;right:0;background:#fff;border-bottom:1px solid #e2e8f0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:14px 28px}
+.logo{font-weight:900;font-size:22px;color:#0f172a}.logo span{color:#2563eb}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{cursor:pointer;font-size:14px;font-weight:600;color:#334155;text-decoration:none}nav a:hover,nav a.active{color:#2563eb}
+.btn{background:#2563eb;color:#fff!important;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn2{border:1px solid #cbd5e1;padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;background:#fff}
+main{padding-top:76px;min-height:100vh}
+.page{display:none;max-width:1100px;margin:0 auto;padding:40px 20px 80px}.page.active{display:block}
+.hero{text-align:center;padding:40px 0}.hero h1{font-size:48px;line-height:1.1;letter-spacing:-1px}.hero h1 em{color:#2563eb;font-style:normal}.hero p{font-size:18px;color:#475569;max-width:720px;margin:18px auto}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:30px 0}.kpi{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:20px;text-align:center}.kpi b{font-size:28px;color:#2563eb}.kpi span{display:block;font-size:13px;color:#64748b}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;margin-bottom:16px}.card h3{margin-bottom:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:12px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:14px}th{background:#0f172a;color:#fff}
+input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;margin:8px 0}
+.badge{display:inline-block;background:#dbeafe;color:#1e40af;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;padding:40px 20px;text-align:center;font-size:14px}
+@media(max-width:700px){.grid2,.grid3,.kpis{grid-template-columns:1fr}.hero h1{font-size:32px}nav{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Valu<span>Norm</span></div>
+<nav>
+<a onclick="show('accueil')" class="active">Accueil</a>
+<a onclick="show('methodo')">Méthodologie</a>
+<a onclick="show('fonc')">Fonctionnalités</a>
+<a onclick="show('rapport')">Exemple de rapport</a>
+<a onclick="show('securite')">Sécurité</a>
+<a onclick="show('cpa')">Pour CPA</a>
+<a onclick="show('cbv')">Pour CBV</a>
+<a onclick="show('tarifs')">Tarifs</a>
+<a onclick="show('cas')">Études de cas</a>
+<a onclick="show('apropos')">À propos</a>
+</nav>
+<a class="btn" onclick="show('outil')">Essayer Gratuitement →</a>
+</header>
+
+<main>
+
+<!-- 1 ACCUEIL -->
+<section id="accueil" class="page active">
+<div class="hero">
+<span class="badge">CONÇU POUR CPA • CBV • QUÉBEC</span>
+<h1>Normalisez le BAIIA en <em>15 minutes.</em><br>Dossier défendable, page par page.</h1>
+<p>ValuNorm extrait vos états financiers, identifie les ajustements, justifie chaque normalisation et génère un rapport de 11 pages traçable jusqu'à la page PDF source.</p>
+<div style="margin-top:20px"><a class="btn" onclick="show('outil')">Essayer l'outil →</a> <button class="btn2" onclick="show('methodo')">Voir la méthodologie</button></div>
+</div>
+<div class="kpis"><div class="kpi"><b>15 min</b><span>au lieu de 3h par dossier</span></div><div class="kpi"><b>11 pages</b><span>Rapport complet + checklist CPA</span></div><div class="kpi"><b>100%</b><span>Traçabilité vers le PDF source</span></div><div class="kpi"><b>1 clic</b><span>Export Excel prêt pour le dossier</span></div></div>
+<div class="grid3">
+<div class="card"><h3>🎯 Le problème</h3><p>Un CPA passe 2 à 4h à fouiller les PDF, recalculer le BAIIA, justifier chaque ajustement à la main. Risque d'erreur, dossier difficile à défendre.</p></div>
+<div class="card"><h3>⚡ La solution ValuNorm</h3><p>Déposez vos états financiers. ValuNorm structure, normalise, justifie et exporte. Vous gardez le contrôle, vous validez chaque ajustement.</p></div>
+<div class="card"><h3>📁 Le résultat</h3><p>Rapport de 11 pages, tableau de normalisation, méthode, sources page par page, Excel. Prêt à mettre au dossier ou à envoyer à la banque.</p></div>
+</div>
+<div class="card"><h3>Comment ça marche ? En 3 étapes</h3><p><b>1. Déposez</b> vos états financiers PDF (2-3 ans) → <b>2. Validez</b> les ajustements proposés (salaire propriétaire, loyer, non récurrents) → <b>3. Téléchargez</b> le rapport PDF + Excel.</p><button class="btn" onclick="show('rapport')">Voir un exemple de rapport →</button></div>
+</section>
+
+<!-- 2 METHODOLOGIE -->
+<section id="methodo" class="page">
+<h1>Méthodologie de normalisation du BAIIA</h1><p style="color:#475569;margin:12px 0 20px">Notre méthode suit les pratiques reconnues en évaluation d'entreprise au Québec et au Canada. Chaque ajustement doit être justifié, documenté et traçable.</p>
+<div class="card"><h3>La formule</h3><p style="font-size:20px;font-weight:800">BAIIA Normalisé = Bénéfice Net + Intérêts + Impôts + Amortissement ± Ajustements de normalisation</p><p>Le but : montrer la capacité réelle et récurrente de l'entreprise, sans les éléments qui ne se répéteront pas pour un acheteur.</p></div>
+<div class="card"><h3>Les 7 familles d'ajustements que ValuNorm détecte</h3>
+<table><tr><th>Ajustement</th><th>Exemple</th><th>Justification</th></tr>
+<tr><td>1. Rémunération du propriétaire</td><td>Salaire sous le marché</td><td>Ramener à un salaire de marché</td></tr>
+<tr><td>2. Loyer / Occupation</td><td>Loyer payé à une société liée</td><td>Ajuster au loyer de marché</td></tr>
+<tr><td>3. Dépenses non récurrentes</td><td>Poursuite, sinistre, COVID</td><td>Retirer, ne se répétera pas</td></tr>
+<tr><td>4. Dépenses personnelles</td><td>Voiture, voyage, cellulaire</td><td>Réintégrer au bénéfice</td></tr>
+<tr><td>5. Revenus non récurrents</td><td>Subvention unique, vente d'actif</td><td>Retirer du BAIIA</td></tr>
+<tr><td>6. Transactions avec parties liées</td><td>Honoraires à la holding</td><td>Normaliser au prix du marché</td></tr>
+<tr><td>7. Éléments hors exploitation</td><td>Gain de change, placement</td><td>Exclure du BAIIA d'exploitation</td></tr></table></div>
+<div class="card"><h3>Notre principe : Traçabilité totale</h3><p>Chaque chiffre dans le rapport indique : <b>Document source → Page → Ligne</b>. Exemple : <i>"Salaire propriétaire 2024 : 48 000 $ - États financiers 2024, p.12"</i>. Si Revenu Québec ou un vérificateur demande, vous pouvez prouver en 10 secondes.</p></div>
+</section>
+
+<!-- 3 FONCTIONNALITES -->
+<section id="fonc" class="page">
+<h1>Fonctionnalités</h1><p style="margin:10px 0 20px;color:#475569">Tout ce qu'un cabinet a besoin, rien de superflu.</p>
+<div class="grid2">
+<div class="card"><h3>📄 Extraction PDF intelligente</h3><p>Déposez 2 à 3 ans d'états financiers. ValuNorm lit et structure les chiffres automatiquement.</p></div>
+<div class="card"><h3>🔍 Détection des ajustements</h3><p>Propositions d'ajustements avec justification. Vous acceptez, modifiez ou refusez. Vous gardez le contrôle.</p></div>
+<div class="card"><h3>📊 Rapport de 11 pages</h3><p>Sommaire, méthode, tableau de normalisation, détails, sources, conclusion, checklist CPA.</p></div>
+<div class="card"><h3>📗 Export Excel en 1 clic</h3><p>Tableau prêt pour votre dossier, avec formules visibles et sources.</p></div>
+<div class="card"><h3>✅ Checklist CPA intégrée</h3><p>Vérifiez que rien n'est oublié avant de signer le dossier.</p></div>
+<div class="card"><h3>🗂️ Historique des dossiers</h3><p>Retrouvez chaque dossier, chaque version, chaque rapport généré.</p></div>
+</div>
+</section>
+
+<!-- 4 EXEMPLE RAPPORT -->
+<section id="rapport" class="page">
+<h1>Exemple de rapport ValuNorm</h1><p style="margin:10px 0 20px;color:#475569">Extrait démo — Cabinet fictif, chiffres illustratifs. Le vrai rapport fait 11 pages.</p>
+<div class="card"><h3>Page 1 — Sommaire exécutif</h3><p><b>Entreprise :</b> Plomberie XYZ Inc. | <b>Période :</b> 2022-2024<br><b>BAIIA déclaré 2024 :</b> 312 000 $ → <b>BAIIA normalisé 2024 :</b> 398 500 $</p></div>
+<div class="card"><h3>Page 5 — Tableau de normalisation</h3>
+<table><tr><th>Poste</th><th>2022</th><th>2023</th><th>2024</th></tr><tr><td>BAIIA déclaré</td><td>280 000 $</td><td>295 000 $</td><td>312 000 $</td></tr><tr><td>+ Salaire propriétaire sous-marché</td><td>+62 000 $</td><td>+65 000 $</td><td>+68 000 $</td></tr><tr><td>+ Dépenses personnelles</td><td>+14 000 $</td><td>+15 500 $</td><td>+18 500 $</td></tr><tr><td><b>BAIIA Normalisé</b></td><td><b>356 000 $</b></td><td><b>375 500 $</b></td><td><b>398 500 $</b></td></tr></table></div>
+<div class="card"><h3>Page 11 — Conclusion & Checklist</h3><p>✔ Chaque ajustement justifié et sourcé<br>✔ Méthode documentée<br>✔ Fichier Excel joint<br>✔ Prêt pour dossier CPA / CBV / Banque</p><button class="btn" onclick="show('outil')">Générer votre propre rapport →</button></div>
+</section>
+
+<!-- 5 SECURITE -->
+<section id="securite" class="page">
+<h1>Sécurité & Confidentialité</h1><p style="margin:10px 0 20px;color:#475569">Vos dossiers clients sont sensibles. Nous les traitons comme tels.</p>
+<div class="grid2">
+<div class="card"><h3>🔒 Chiffrement</h3><p>Données chiffrées en transit et au repos. Accès sécurisé par compte.</p></div>
+<div class="card"><h3>🚫 Aucune revente</h3><p>Vos données ne sont jamais vendues, partagées ou utilisées pour entraîner des modèles publics.</p></div>
+<div class="card"><h3>🗑️ Suppression en 1 clic</h3><p>Vous pouvez supprimer un dossier et ses fichiers à tout moment.</p></div>
+<div class="card"><h3>🇨🇦 Données au Canada</h3><p>Hébergement pensé pour les cabinets québécois. Accès limité à votre cabinet.</p></div>
+</div>
+<div class="card"><p><b>Engagement ValuNorm :</b> Vous restez propriétaire de vos données. ValuNorm est un outil d'aide, la décision finale et la signature restent celles du CPA / CBV.</p></div>
+</section>
+
+<!-- 6 CPA -->
+<section id="cpa" class="page">
+<h1>Pour les CPA</h1><p style="margin:10px 0 20px;color:#475569">Moins de temps de saisie. Plus de temps de conseil.</p>
+<div class="card"><h3>Ce que ValuNorm vous fait gagner</h3><p>• <b>2h45 économisées</b> par dossier en moyenne<br>• Dossier <b>défendable</b> devant un vérificateur<br>• Moins d'erreurs de recopie<br>• Rapport uniforme pour tout le cabinet</p></div>
+<div class="card"><h3>Utilisations concrètes</h3><p>• Dossier de fin d'année • Dossier de vente d'entreprise • Financement bancaire • Vérification diligente • Litige / Revenu Québec</p></div>
+<button class="btn" onclick="show('outil')">Demander une démo CPA →</button>
+</section>
+
+<!-- 7 CBV -->
+<section id="cbv" class="page">
+<h1>Pour les CBV</h1><p style="margin:10px 0 20px;color:#475569">Un BAIIA normalisé propre = une évaluation crédible.</p>
+<div class="card"><h3>Pourquoi les CBV utilisent ValuNorm</h3><p>• BAIIA normalisé sur 3 ans, prêt pour le multiple<br>• Chaque ajustement sourcé, page par page<br>• Rapport qui se joint en annexe au rapport d'évaluation<br>• Gain de temps sur la partie la plus longue du dossier</p></div>
+<div class="card"><h3>Exemple</h3><p>BAIIA normalisé 398 500 $ x Multiple 4,5 = <b>Valeur d'entreprise indicative 1 793 250 $</b> (avant ajustements de dette / fonds de roulement). Le CBV garde le contrôle du multiple et des autres ajustements.</p></div>
+</section>
+
+<!-- 8 TARIFS -->
+<section id="tarifs" class="page">
+<h1>Tarifs</h1><p style="margin:10px 0 20px;color:#475569">Commencez gratuitement. Sans carte de crédit.</p>
+<div class="grid3">
+<div class="card"><h3>PILOTE</h3><p style="font-size:28px;font-weight:900">0 $ <span style="font-size:14px">/ 60 jours</span></p><p>Pour tester avec 2 dossiers réels<br>✔ Rapport complet<br>✔ Export Excel<br>✔ Support</p><button class="btn2" onclick="show('outil')">Commencer →</button></div>
+<div class="card" style="border:2px solid #2563eb"><h3>CABINET ⭐ Le plus choisi</h3><p style="font-size:28px;font-weight:900">149 $ <span style="font-size:14px">/ mois</span></p><p>Pour les petits cabinets<br>✔ Dossiers illimités<br>✔ 3 utilisateurs<br>✔ Historique complet</p><button class="btn" onclick="show('outil')">Choisir Cabinet →</button></div>
+<div class="card"><h3>ENTREPRISE</h3><p style="font-size:28px;font-weight:900">Sur mesure</p><p>Pour les grands cabinets<br>✔ Utilisateurs illimités<br>✔ Formation équipe<br>✔ Support prioritaire</p><button class="btn2" onclick="show('apropos')">Nous contacter →</button></div>
+</div>
+</section>
+
+<!-- 9 CAS -->
+<section id="cas" class="page">
+<h1>Études de cas</h1>
+<div class="card"><h3>Cabinet pilote — Montréal (anonymisé)</h3><p><b>Contexte :</b> Cabinet de 4 CPA, 12 dossiers d'évaluation par an.<br><b>Avant :</b> 3h par dossier de normalisation.<br><b>Avec ValuNorm :</b> 18 minutes par dossier.<br><b>Résultat :</b> Rapport accepté par la banque sans demande de précision. Le CPA a pu facturer du conseil au lieu de la saisie.</p><p style="color:#64748b;font-size:14px">"On a enfin un dossier qu'on peut défendre page par page." — CPA, Montréal</p></div>
+<div class="card"><h3>Vous voulez devenir cabinet pilote ?</h3><p>5 places gratuites pour Montréal et Québec. 60 jours gratuits, en échange d'un retour de 15 minutes.</p><button class="btn" onclick="show('apropos')">Devenir pilote →</button></div>
+</section>
+
+<!-- 10 A PROPOS -->
+<section id="apropos" class="page">
+<h1>À propos de ValuNorm</h1><p style="margin:10px 0 20px;color:#475569">Créé à Montréal par un jeune entrepreneur passionné par la finance et l'évaluation d'entreprise.</p>
+<div class="card"><h3>Notre mission</h3><p>Rendre la normalisation du BAIIA plus rapide, plus rigoureuse et plus transparente pour les CPA et CBV du Québec. Pas pour remplacer le professionnel, mais pour lui redonner du temps pour conseiller.</p></div>
+<div class="card"><h3>Demander une démo / Devenir pilote</h3>
+<input placeholder="Nom complet"><input placeholder="Email professionnel"><input placeholder="Cabinet / Entreprise"><textarea placeholder="Votre besoin : ex. 10 dossiers par an, besoin pour un client..."></textarea><button class="btn" onclick="alert('Merci ! Nous vous recontactons sous 24h.')">Envoyer ma demande →</button></div>
+</section>
+
+<!-- OUTIL -->
+<section id="outil" class="page">
+<h1>Essayer l'outil ValuNorm</h1><p style="margin:10px 0 20px;color:#475569">Version démo. Déposez vos états financiers PDF pour générer votre rapport.</p>
+<div class="card" style="text-align:center;padding:40px">
+<p style="font-size:48px">📄</p><h3>Déposez vos états financiers (PDF)</h3><p>2 à 3 ans recommandés • Fichiers traités de façon confidentielle</p><br>
+<input type="file" accept=".pdf"><br><br>
+<button class="btn" onclick="alert('Démo : connectez ici votre outil existant.')">Générer mon rapport de 11 pages →</button>
+<p style="font-size:13px;color:#64748b;margin-top:12px">En cliquant, vous acceptez que le fichier soit traité uniquement pour générer votre rapport.</p>
+</div>
+<div class="card"><h3>Ce que vous allez recevoir</h3><p>✔ Rapport PDF 11 pages ✔ Tableau Excel ✔ Checklist CPA ✔ Sources page par page</p></div>
+</section>
+
+</main>
+<footer>© 2026 ValuNorm — Montréal, Québec • Méthodologie • Sécurité • Tarifs • Contact<br><span style="font-size:12px">ValuNorm est un outil d'aide. La décision finale appartient au CPA / CBV.</span></footer>
+<script>
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));window.scrollTo(0,0)}
+</script>
+</body>
+                                                                           </html>
